@@ -7,7 +7,8 @@
 
 <p align="center">
   <a href="https://kwork.ru/user/atoyan22"><img src="https://img.shields.io/badge/Заказать_сайт-Kwork-FF6B00?style=for-the-badge" alt="Заказать на Kwork"></a>
-  <a href="https://atoyanartem.github.io/alan/"><img src="https://img.shields.io/badge/Пример_работы-Alan_Кай-22d3ee?style=for-the-badge" alt="Пример работы"></a>
+  <a href="https://atoyanartem.github.io/alan/"><img src="https://img.shields.io/badge/Пример-Alan_Кай-22d3ee?style=for-the-badge" alt="Пример: Alan Кай"></a>
+  <a href="https://atoyanartem.github.io/penka/"><img src="https://img.shields.io/badge/Пример-Пенка-a78bfa?style=for-the-badge" alt="Пример: Пенка"></a>
 </p>
 
 ---
@@ -39,6 +40,13 @@
 
 **[Alan Кай: сайт спа-салона](https://atoyanartem.github.io/alan/)** · [код](https://github.com/AtoyanArtem/alan)<br>
 Заказ для реального салона: адаптивный лендинг с фиксированным меню, бургер-меню на телефоне, сеткой услуг и формой онлайн-записи.
+
+<a href="https://atoyanartem.github.io/penka/">
+  <img src="assets/penka-preview.png" alt="Лендинг кофейни Пенка" width="600">
+</a>
+
+**[Пенка: лендинг кофейни](https://atoyanartem.github.io/penka/)** · [код](https://github.com/AtoyanArtem/penka)<br>
+Демо-проект: меню с вкладками, слайдер отзывов со свайпом, форма брони с маской телефона и проверкой полей, анимации при прокрутке.
 
 <details>
 <summary>Учебные проекты (КубГУ, 2024)</summary>
